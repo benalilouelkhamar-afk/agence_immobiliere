@@ -13,6 +13,9 @@ const AGENCE = {
   instagramNom: "@agence_immobiliere_marrakech"
 };
 
+/* Photos : Unsplash (licence gratuite) — à remplacer par les vraies photos du client */
+const U = (id) => "https://images.unsplash.com/photo-" + id + "?auto=format&fit=crop&w=1600&q=80";
+
 /* prix: nombre en MAD par nuit, ou null => "Prix sur demande" */
 const LOGEMENTS = [
   {
@@ -34,15 +37,15 @@ const LOGEMENTS = [
     ],
     equipements: ["Piscine privée", "Jardin & palmiers", "Wi-Fi", "Climatisation", "Cuisine équipée", "Parking privé", "Salon marocain", "Linge de maison fourni"],
     images: [
-      "images/villa-piscine.jpg",
-      "images/villa-sejour.jpg",
-      "images/villa-salon-marocain.jpg",
-      "images/villa-chambre.jpg",
-      "images/villa-piscine-jardin.jpg",
-      "images/villa-facade.jpg",
-      "images/villa-jardin.jpg",
-      "images/villa-deco.jpg",
-      "images/villa-entree.jpg"
+      U("1707189856923-46dd41ea2bdc"),
+      U("1596178067639-5c6e68aea6dc"),
+      U("1782939355626-8df602c595fb"),
+      U("1611892440504-42a792e24d32"),
+      U("1721989518229-3e84837fc398"),
+      U("1540396515873-dd778f7679e7"),
+      U("1595595183083-d40937b04cf3"),
+      U("1692736933760-8a8a9b8c1b6f"),
+      U("1758621668597-8e2e30bf7039")
     ]
   },
   {
@@ -64,10 +67,11 @@ const LOGEMENTS = [
     ],
     equipements: ["Wi-Fi", "Climatisation", "Cuisine équipée", "Machine à laver", "Résidence sécurisée", "Ascenseur", "Linge de maison fourni", "Proche commerces"],
     images: [
-      "images/appart-salon.jpg",
-      "images/appart-chambre.jpg",
-      "images/appart-cuisine.jpg",
-      "images/gueliz-residence.jpg"
+      U("1758957701419-2c6e266f7988"),
+      U("1618773928121-c32242e63f39"),
+      U("1556911220-bff31c812dba"),
+      U("1680416124510-5eae1beca412"),
+      U("1587974928442-77dc3e0dba72")
     ]
   },
   {
@@ -89,10 +93,11 @@ const LOGEMENTS = [
     ],
     equipements: ["Wi-Fi", "Climatisation", "Cuisine équipée", "Télévision", "Balcon", "Linge de maison fourni"],
     images: [
-      "images/gueliz-residence.jpg",
-      "images/appart-salon.jpg",
-      "images/appart-chambre.jpg",
-      "images/appart-cuisine.jpg"
+      U("1603072845032-7b5bd641a82a"),
+      U("1631049307264-da0ec9d70304"),
+      U("1596205250168-c3583813eea0"),
+      U("1682184805271-11671b7ecf4c"),
+      U("1599859725763-4a16c9468890")
     ]
   },
   {
@@ -114,9 +119,10 @@ const LOGEMENTS = [
     ],
     equipements: ["Wi-Fi", "Climatisation", "Coin cuisine", "Télévision", "Linge de maison fourni", "Arrivée autonome possible"],
     images: [
-      "images/appart-chambre.jpg",
-      "images/appart-cuisine.jpg",
-      "images/gueliz-residence.jpg"
+      U("1682184805271-11671b7ecf4c"),
+      U("1566665797739-1674de7a421a"),
+      U("1632583824020-937ae9564495"),
+      U("1615482475488-8f1ff9addba5")
     ]
   }
 ];

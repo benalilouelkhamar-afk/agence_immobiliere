@@ -19,5 +19,5 @@ Site vitrine multi-pages en HTML / CSS / JavaScript (sans framework).
 
 ## À compléter
 - Prix des appartements et du studio (affichés « Prix sur demande »)
-- Photos originales en haute qualité (les actuelles sont extraites des vidéos Instagram)
+- Photos : la maquette utilise des photos Unsplash (licence gratuite, chargées en ligne). Les remplacer par les vraies photos du client dans `js/data.js` et les pages HTML. Les images extraites des vidéos Instagram sont dans `images/instagram/`.
 - Adresse exacte, vrais avis clients, histoire de l'agence
