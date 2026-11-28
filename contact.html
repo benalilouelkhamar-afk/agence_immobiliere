@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Inter:wght@400;500;600;700&family=Noto+Kufi+Arabic:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%231F3FBF'/%3E%3Cpath d='M5 11.5l7-5.5 7 5.5M7 10.5V18h10v-7.5' fill='none' stroke='white' stroke-width='1.8'/%3E%3C/svg%3E">
+<title>Contact — Agence Immobilière Marrakech</title>
+<meta name="description" content="Contactez l'agence par téléphone, WhatsApp ou e-mail. Guéliz, Marrakech.">
+</head>
+<body data-page="contact">
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="page-hero">
+    <img src="images/villa-facade.jpg" alt="" aria-hidden="true">
+    <div class="container">
+      <nav class="crumbs" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a> / <span>Contact</span></nav>
+      <h1>Contactez-nous</h1>
+      <p>Une question, une demande de prix ou de disponibilité ? Nous répondons 7j/7.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:64px">
+    <div class="container contact-grid">
+      <div class="contact-list reveal">
+        <a class="contact-item" href="tel:0625741005"><span class="contact-item__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg></span><div><small>Téléphone</small><strong>06 25 74 10 05</strong></div></a>
+        <a class="contact-item" href="https://wa.me/212777251830" target="_blank" rel="noopener"><span class="contact-item__icon" style="background:#E3F4EA;color:#1E9E55"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg></span><div><small>WhatsApp</small><strong>07 77 25 18 30</strong></div></a>
+        <a class="contact-item" href="mailto:haddadik129@gmail.com"><span class="contact-item__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><div><small>E-mail</small><strong>haddadik129@gmail.com</strong></div></a>
+        <a class="contact-item" href="https://www.instagram.com/agence_immobiliere_marrakech/" target="_blank" rel="noopener"><span class="contact-item__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></span><div><small>Instagram</small><strong>@agence_immobiliere_marrakech</strong></div></a>
+        <div class="contact-item"><span class="contact-item__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><div><small>Adresse</small><strong>[Rue, numéro] — Guéliz, Marrakech</strong></div></div>
+      </div>
+
+      <form class="form-card reveal" data-wa="Bonjour, je vous contacte depuis votre site :" novalidate>
+        <h2 style="font-size:28px;margin-bottom:20px">Envoyez-nous un message</h2>
+        <div class="form-grid">
+          <label class="field">Nom<input type="text" name="nom" required autocomplete="name"></label>
+          <label class="field">Téléphone<input type="tel" name="telephone" required autocomplete="tel"></label>
+          <label class="field full">Sujet
+            <select name="sujet"><option>Demande de disponibilité</option><option>Demande de prix</option><option>Location au mois</option><option>Je suis propriétaire</option><option>Autre</option></select>
+          </label>
+          <label class="field full">Message<textarea name="message" required placeholder="Votre message…"></textarea></label>
+          <p class="form-msg full" role="status">Merci ! WhatsApp s'ouvre avec votre message.</p>
+          <button class="btn btn--blue full" type="submit">Envoyer le message</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="section section--white" style="padding-top:0;background:transparent">
+    <div class="container">
+      <iframe class="map" title="Carte : Guéliz, Marrakech" loading="lazy" src="https://www.google.com/maps?q=Gueliz%2C%20Marrakech&output=embed"></iframe>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

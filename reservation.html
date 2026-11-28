@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Inter:wght@400;500;600;700&family=Noto+Kufi+Arabic:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%231F3FBF'/%3E%3Cpath d='M5 11.5l7-5.5 7 5.5M7 10.5V18h10v-7.5' fill='none' stroke='white' stroke-width='1.8'/%3E%3C/svg%3E">
+<title>Réservation — Agence Immobilière Marrakech</title>
+<meta name="description" content="Envoyez votre demande de réservation : dates, voyageurs et logement souhaité.">
+</head>
+<body data-page="reservation">
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="page-hero">
+    <img src="images/villa-piscine.jpg" alt="" aria-hidden="true">
+    <div class="container">
+      <nav class="crumbs" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a> / <span>Réservation</span></nav>
+      <h1>Demande de réservation</h1>
+      <p>Remplissez le formulaire, votre demande s'ouvre directement sur WhatsApp. Nous vous répondons rapidement avec les disponibilités et le prix.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:64px">
+    <div class="container contact-grid">
+      <div class="reveal">
+        <span class="eyebrow">Comment ça marche</span>
+        <h2 class="h2" style="margin-bottom:24px">Simple et rapide</h2>
+        <div class="contact-list">
+          <div class="contact-item"><span class="contact-item__icon" style="font-family:var(--ff-head);font-weight:800;font-size:20px">1</span><div><strong>Remplissez le formulaire</strong><small>Dates, voyageurs, logement souhaité</small></div></div>
+          <div class="contact-item"><span class="contact-item__icon" style="font-family:var(--ff-head);font-weight:800;font-size:20px">2</span><div><strong>Envoyez sur WhatsApp</strong><small>Le message est déjà rédigé pour vous</small></div></div>
+          <div class="contact-item"><span class="contact-item__icon" style="font-family:var(--ff-head);font-weight:800;font-size:20px">3</span><div><strong>Recevez la confirmation</strong><small>Disponibilités, prix et adresse exacte</small></div></div>
+        </div>
+        <img src="images/villa-sejour.jpg" alt="Séjour de la villa" style="border-radius:24px;margin-top:24px;aspect-ratio:16/10;object-fit:cover;width:100%">
+      </div>
+
+      <form class="form-card reveal" data-wa="Bonjour, je souhaite faire une demande de réservation :" novalidate>
+        <div class="form-grid">
+          <label class="field full">Nom complet<input type="text" name="nom" placeholder="Votre nom" required autocomplete="name"></label>
+          <label class="field">Téléphone / WhatsApp<input type="tel" name="telephone" placeholder="+212 6 …" required autocomplete="tel"></label>
+          <label class="field">E-mail (facultatif)<input type="email" name="email" placeholder="vous@exemple.com" autocomplete="email"></label>
+          <label class="field">Arrivée<input type="date" name="arrivee" required></label>
+          <label class="field">Départ<input type="date" name="depart" required></label>
+          <label class="field">Voyageurs
+            <select name="voyageurs"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5–8</option><option>9+</option></select>
+          </label>
+          <label class="field">Logement<select name="logement" id="res-logement"></select></label>
+          <label class="field full">Message<textarea name="message" placeholder="Une demande particulière ? (heure d'arrivée, lit bébé, transfert aéroport…)"></textarea></label>
+          <p class="form-msg full" role="status">Merci ! WhatsApp s'ouvre avec votre demande. Il ne reste qu'à appuyer sur « Envoyer ».</p>
+          <button class="btn btn--wa full" type="submit"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>Envoyer la demande sur WhatsApp</button>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

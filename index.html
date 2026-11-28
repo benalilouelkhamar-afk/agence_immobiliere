@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Inter:wght@400;500;600;700&family=Noto+Kufi+Arabic:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%231F3FBF'/%3E%3Cpath d='M5 11.5l7-5.5 7 5.5M7 10.5V18h10v-7.5' fill='none' stroke='white' stroke-width='1.8'/%3E%3C/svg%3E">
+<title>Agence Immobilière Marrakech — Appartements & villas à louer à la nuit</title>
+<meta name="description" content="Location courte et moyenne durée à Marrakech : appartements à Guéliz, studios et villa de luxe avec piscine. Réservation rapide sur WhatsApp.">
+</head>
+<body data-page="accueil">
+<div id="site-header"></div>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg"><img src="images/villa-piscine-jardin.jpg" alt="Piscine et jardin de palmiers d'une villa à Marrakech"></div>
+    <div class="container hero__content">
+      <span class="hero__tag">★ Location à la nuit · Guéliz & Route de l'Ourika</span>
+      <h1>Votre séjour à Marrakech commence ici.</h1>
+      <p class="hero__ar ar" lang="ar" dir="rtl" style="text-align:left">شقق للكراء اليومي في مدينة مراكش</p>
+      <p class="hero__text">Appartements meublés en plein Guéliz, studios et villa de luxe avec piscine. Réservation simple, accueil personnalisé, réponse rapide 7j/7.</p>
+      <div class="hero__actions">
+        <a class="btn btn--blue" href="logements.html">Voir les logements</a>
+        <a class="btn btn--light" href="reservation.html">Vérifier les disponibilités</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- RECHERCHE -->
+  <div class="container search">
+    <form class="search__box" id="quick-search" aria-label="Recherche rapide">
+      <label class="field">Type de logement
+        <select name="type">
+          <option value="tous">Tous les logements</option>
+          <option value="appartement">Appartement</option>
+          <option value="studio">Studio</option>
+          <option value="villa">Villa avec piscine</option>
+        </select>
+      </label>
+      <label class="field">Arrivée<input type="date" name="arrivee"></label>
+      <label class="field">Départ<input type="date" name="depart"></label>
+      <label class="field">Voyageurs
+        <select name="voyageurs"><option>1</option><option selected>2</option><option>3–4</option><option>5–8</option><option>9+</option></select>
+      </label>
+      <button class="btn btn--blue" type="submit">Rechercher</button>
+    </form>
+  </div>
+
+  <!-- INTRO + STATS -->
+  <section class="section" style="padding-top:88px">
+    <div class="container">
+      <div class="split">
+        <div class="split__media reveal">
+          <img src="images/villa-sejour.jpg" alt="Grand séjour lumineux avec salle à manger">
+          <div class="split__float"><img src="images/villa-chambre.jpg" alt="Chambre avec lit double"></div>
+        </div>
+        <div class="reveal">
+          <span class="eyebrow">Bienvenue · مرحبا بالجميع</span>
+          <h2 class="h2">Des logements choisis, propres et prêts à vous accueillir.</h2>
+          <p class="lead" style="margin-top:18px">Nous louons des appartements, studios et villas à Marrakech, à la nuit, à la semaine ou au mois. Chaque logement est vérifié, nettoyé et équipé avant votre arrivée.</p>
+          <ul class="checklist">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg>Emplacements centraux à Guéliz, près des cafés et commerces</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg>Villa de luxe avec piscine pour les familles et les groupes</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg>Réservation directe sur WhatsApp, sans frais de plateforme</li>
+          </ul>
+          <a class="btn btn--ink" href="apropos.html">Découvrir l'agence</a>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat reveal"><div class="stat__num" data-count="8300" data-suffix="+">8 300+</div><div class="stat__label">abonnés sur Instagram</div></div>
+        <div class="stat reveal"><div class="stat__num" data-count="4">4</div><div class="stat__label">types de logements</div></div>
+        <div class="stat reveal"><div class="stat__num">7j/7</div><div class="stat__label">réponse sur WhatsApp</div></div>
+        <div class="stat reveal"><div class="stat__num">24h</div><div class="stat__label">pour confirmer votre séjour</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOGEMENTS -->
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head">
+        <div><span class="eyebrow">Nos logements</span><h2 class="h2">Choisissez votre séjour</h2></div>
+        <a class="btn btn--ghost" href="logements.html">Tous les logements →</a>
+      </div>
+      <div class="grid-cards" id="featured"></div>
+    </div>
+  </section>
+
+  <!-- VILLA -->
+  <section class="section">
+    <div class="container">
+      <div class="split split--rev">
+        <div class="split__media reveal">
+          <img src="images/villa-facade.jpg" alt="Façade moderne de la villa avec salon extérieur">
+          <div class="split__float"><img src="images/villa-piscine.jpg" alt="Piscine de la villa"></div>
+        </div>
+        <div class="reveal">
+          <span class="eyebrow">Villa de luxe · Route de l'Ourika</span>
+          <h2 class="h2">Une villa avec piscine, à 20 minutes de la ville.</h2>
+          <p class="lead" style="margin-top:18px">Architecture contemporaine, grande piscine, jardin de palmiers, salon marocain et chambres confortables. Le lieu idéal pour les vacances en famille ou entre amis.</p>
+          <p style="font-family:var(--ff-head);font-size:34px;font-weight:800;margin:26px 0">1 800 MAD <span style="font-family:var(--ff-body);font-size:16px;font-weight:500;color:var(--muted)">/ nuit</span></p>
+          <div class="hero__actions">
+            <a class="btn btn--blue" href="logement.html?id=villa-ourika">Voir la villa</a>
+            <a class="btn btn--ghost" href="reservation.html?id=villa-ourika">Réserver</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ATOUTS -->
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head">
+        <div><span class="eyebrow">Pourquoi nous</span><h2 class="h2" style="max-width:720px">Un séjour simple, du premier message jusqu'au départ.</h2></div>
+      </div>
+      <div class="features">
+        <div class="feature reveal"><span class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><h3>Emplacement central</h3><p>Guéliz, le quartier moderne de Marrakech : restaurants, boutiques et transports à pied.</p></div>
+        <div class="feature reveal"><span class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></span><h3>À la nuit ou au mois</h3><p>Une nuit, un week-end ou plusieurs semaines : vous choisissez la durée qui vous convient.</p></div>
+        <div class="feature reveal"><span class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span><h3>Réponse rapide</h3><p>Écrivez-nous sur WhatsApp ou Instagram : photos, prix et disponibilités en quelques minutes.</p></div>
+        <div class="feature reveal"><span class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.7-7 9-4-1.3-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><h3>Logements vérifiés</h3><p>Propres, équipés (Wi-Fi, cuisine, climatisation) et conformes aux photos.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIE -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div><span class="eyebrow">Galerie</span><h2 class="h2">Un aperçu de nos logements</h2></div>
+        <a class="btn btn--ghost" href="https://www.instagram.com/agence_immobiliere_marrakech/" target="_blank" rel="noopener">Suivre sur Instagram</a>
+      </div>
+      <div class="mosaic">
+        <a class="tall wide" href="images/villa-piscine-jardin.jpg"><img src="images/villa-piscine-jardin.jpg" alt="Piscine et jardin" loading="lazy"></a>
+        <a href="images/villa-salon-marocain.jpg"><img src="images/villa-salon-marocain.jpg" alt="Salon marocain" loading="lazy"></a>
+        <a href="images/villa-chambre.jpg"><img src="images/villa-chambre.jpg" alt="Chambre" loading="lazy"></a>
+        <a href="images/villa-jardin.jpg"><img src="images/villa-jardin.jpg" alt="Jardin de cactus et palmiers" loading="lazy"></a>
+        <a href="images/villa-sejour.jpg"><img src="images/villa-sejour.jpg" alt="Séjour et salle à manger" loading="lazy"></a>
+        <a class="wide" href="images/gueliz-residence.jpg"><img src="images/gueliz-residence.jpg" alt="Résidence à Guéliz" loading="lazy"></a>
+        <a href="images/appart-salon.jpg"><img src="images/appart-salon.jpg" alt="Salon d'appartement" loading="lazy"></a>
+        <a href="images/villa-deco.jpg"><img src="images/villa-deco.jpg" alt="Décoration de la villa" loading="lazy"></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ÉTAPES -->
+  <section class="section section--ink">
+    <div class="container">
+      <div class="section-head">
+        <div><span class="eyebrow">Réservation</span><h2 class="h2" style="color:#fff">Réservez en 3 étapes</h2></div>
+        <a class="btn btn--light" href="reservation.html">Faire une demande</a>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><span class="step__num">1</span><h3>Envoyez vos dates</h3><p>Indiquez vos dates, le nombre de personnes et le type de logement souhaité.</p></div>
+        <div class="step reveal"><span class="step__num">2</span><h3>Recevez nos propositions</h3><p>Nous vous envoyons les logements disponibles, les photos et le prix sur WhatsApp.</p></div>
+        <div class="step reveal"><span class="step__num">3</span><h3>Confirmez et profitez</h3><p>Confirmez votre réservation, on vous accueille à l'arrivée et on vous remet les clés.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AVIS -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><div><span class="eyebrow">Avis clients</span><h2 class="h2">Ils ont séjourné chez nous</h2></div></div>
+      <div class="quotes">
+        <figure class="quote reveal" style="margin:0"><span class="quote__stars" aria-label="5 étoiles sur 5">★★★★★</span><p>« [Avis client à ajouter] Appartement propre et bien situé, réponse très rapide sur WhatsApp. »</p><figcaption class="quote__who"><span class="quote__avatar">A</span><span><strong>[Prénom]</strong><br>[Ville]</span></figcaption></figure>
+        <figure class="quote reveal" style="margin:0"><span class="quote__stars" aria-label="5 étoiles sur 5">★★★★★</span><p>« [Avis client à ajouter] La villa est magnifique, la piscine parfaite pour les enfants. »</p><figcaption class="quote__who"><span class="quote__avatar">S</span><span><strong>[Prénom]</strong><br>[Ville]</span></figcaption></figure>
+        <figure class="quote reveal" style="margin:0"><span class="quote__stars" aria-label="5 étoiles sur 5">★★★★★</span><p>« [Avis client à ajouter] Accueil chaleureux et logement conforme aux photos. »</p><figcaption class="quote__who"><span class="quote__avatar">M</span><span><strong>[Prénom]</strong><br>[Ville]</span></figcaption></figure>
+      </div>
+      <p class="note-mock">Maquette : remplacer par de vrais avis clients.</p>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="cta reveal">
+        <img src="images/villa-piscine.jpg" alt="" aria-hidden="true">
+        <div class="cta__inner">
+          <h2>Prêt à réserver votre séjour à Marrakech ?</h2>
+          <p style="font-size:18px;opacity:.9">Envoyez-nous vos dates, on vous répond avec les disponibilités et le meilleur prix.</p>
+          <div class="hero__actions">
+            <a class="btn btn--wa" href="https://wa.me/212777251830?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20un%20logement." target="_blank" rel="noopener">Écrire sur WhatsApp</a>
+            <a class="btn btn--light" href="tel:0625741005">Appeler 06 25 74 10 05</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
